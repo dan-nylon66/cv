@@ -160,7 +160,24 @@
     line-height:1.62;
     color:var(--ink);
     max-width:none;
+    display:grid;
+    gap:13px;
   }
+  .summary-item{
+    display:grid;
+    grid-template-columns:155px minmax(0,1fr);
+    gap:16px;
+    align-items:baseline;
+  }
+  .summary-heading{
+    margin:0;
+    font-family:var(--display);
+    font-size:12px;
+    font-weight:700;
+    line-height:1.4;
+    color:var(--accent);
+  }
+  .summary-item p{margin:0;}
 
   /* ---------- roles ---------- */
   .role{margin-top:24px;}
@@ -280,6 +297,7 @@
     .lead{display:none;}
     .years{order:3;flex-basis:100%;}
     .subhead{flex-direction:column;align-items:flex-start;gap:4px;}
+    .summary-item{grid-template-columns:1fr;gap:4px;}
     ul li,.scope,.summary{max-width:none;}
   }
 
@@ -301,7 +319,9 @@
     .band{page-break-after:avoid;break-after:avoid;margin-top:22px;}
     .role{margin-top:17px;}
     .early{margin-top:13px;}
-    .summary{font-size:11px;}
+    .summary{font-size:11px;gap:8px;}
+    .summary-item{grid-template-columns:128px minmax(0,1fr);gap:10px;break-inside:avoid;}
+    .summary-heading{font-size:10px;}
     .org{font-size:13.5px;}
     a{color:inherit;border-bottom:0;}
   }
@@ -336,7 +356,20 @@
   </header>
 
   <div class="band"><span class="band-label">Summary</span><span class="band-rule"></span></div>
-  <p class="summary">Technology executive applying 35+ years of operations leadership to the next era of production engineering: agentic operations, where AI agents work alongside engineers to detect, diagnose, and resolve issues on internet-scale platforms. Built and led Site Reliability Engineering, Production Engineering, Cloud Infrastructure, and Technical Operations organizations supporting hundreds of millions of users and global real-time services, including the migration of more than 500&nbsp;PB of Yahoo Mail data to Google Cloud. Track record improving reliability, scaling engineering organizations, modernizing infrastructure, and reducing operating cost.</p>
+  <div class="summary">
+    <section class="summary-item">
+      <h2 class="summary-heading">Agentic Operations</h2>
+      <p>Driving the next evolution of production engineering: from reactive, human-driven operations to intelligent systems where AI agents continuously observe, reason, and act across production environments under engineering oversight. Scaled AI adoption from 0% to 98%, with 51 active initiatives spanning incident investigation, reliability intelligence, operational automation, and MCP-enabled tooling.</p>
+    </section>
+    <section class="summary-item">
+      <h2 class="summary-heading">Engineering Leadership</h2>
+      <p>35+ years building and leading global engineering organizations responsible for operating internet-scale services. Develop technical leaders, establish operational accountability, and build engineering cultures that balance reliability, engineering velocity, and infrastructure economics.</p>
+    </section>
+    <section class="summary-item">
+      <h2 class="summary-heading">Execution at Scale</h2>
+      <p>Led execution of Yahoo Mail&rsquo;s plan to migrate hundreds of millions of users and 500+&nbsp;PB of data to Google Cloud, tracking ahead of schedule and under budget while improving performance and availability.</p>
+    </section>
+  </div>
 
   <div class="band"><span class="band-label">Experience</span><span class="band-rule"></span></div>
 
@@ -344,16 +377,16 @@
     <div class="head">
       <h2 class="org">Yahoo!</h2>
       <span class="lead"></span>
-      <span class="years">2017&ndash;Present</span>
+      <span class="years">Aug 2017&ndash;Dec 2026</span>
     </div>
     <div class="subhead">
       <span class="title">Senior Director, Production Engineering</span>
       <span class="loc">Sunnyvale, CA</span>
     </div>
-    <p class="scope">Lead Production Engineering for Yahoo Mail, one of the world&rsquo;s largest consumer platforms. Own reliability, scalability, production infrastructure, service operations, capacity, and operational engineering for systems serving hundreds of millions of users, while modernizing the platform through its large-scale transition to Google Cloud.</p>
+    <p class="scope">Led Production Engineering for Yahoo Mail, one of the world&rsquo;s largest consumer platforms. Owned reliability, scalability, production infrastructure, service operations, capacity, and operational engineering for systems serving hundreds of millions of users, while modernizing the platform through its large-scale transition to Google Cloud.</p>
     <div class="ach-label">Selected Achievements</div>
     <ul>
-      <li>Lead the publicly announced migration of hundreds of millions of mailboxes and more than 500 PB of Yahoo Mail data to Google Cloud, transforming one of the largest consumer mail platforms while maintaining service continuity, on plan and on budget.</li>
+      <li>Led the publicly announced program to migrate hundreds of millions of mailboxes and more than 500 PB of Yahoo Mail data to Google Cloud, transforming one of the largest consumer mail platforms while maintaining service continuity.</li>
       <li>Cut serious incidents (P1 and P2) 85% from 2018 to 2024, with P1 incidents falling from 19 to 3. Delivered a full year with zero Mail-responsible P1 incidents.</li>
       <li>Built and sustained a global Production Engineering organization with employee engagement among the highest at Yahoo, strengthening technical leadership, operational ownership, and engineering execution.</li>
       <li>Partnered across engineering, product, finance, and Google Cloud on migration strategy, demand planning, capacity, cost optimization, and execution of the multi-year cloud transformation.</li>
@@ -542,3 +575,4 @@
 
 </body>
 </html>
+
